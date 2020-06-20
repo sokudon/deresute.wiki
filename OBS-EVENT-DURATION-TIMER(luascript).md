@@ -1,0 +1,142 @@
+this is obs timer plugin for event duration to display EVENT imfomations.
+
+https://github.com/sokudon/deresute/blob/master/OBSdere.lua
+//usage all out sample
+OS time: %N %n elapsed time %K %t Japan time: %JST %n Remaining time: %L %t%t Start time: %SJ%n Event time: %I %t%t End time %EJ% T%P%%n%Q
+<img src="https://github.com/sokudon/deresute/blob/master/OBSdere.lua%20duration.png">
+support time decription ISO8601/unix/local(depends on your OS clock settting).
+recommanded ISO861/unix format becasuse local time is defferent...
+<img src="https://github.com/sokudon/deresute/blob/master/obs_duration_iso8601.png">
+<img src="https://github.com/sokudon/deresute/blob/master/obs_duration_unix.png">
+<img src="https://github.com/sokudon/deresute/blob/master/obs_duration_loca%20time.png">
+%T Event name/Title
+%N Current time OS dependent, time format possible
+%JST Japan time, time format available
+%I event period, remaining format support
+%T title name
+Supports %K elapsed time and remaining format
+%L Remaining time, remaining format support
+%P progress%
+%Q progress bar
+%SJ event start Japan time
+%S event start time
+%EJ event end Japan time
+%E event end time
+
+// Time format list
+%Y-%m-%dT%H:%M:%S%z (%a) => 2020-06-02T01:52:00+0900 (Tue day)
+--%a Locale's abbreviated weekday name (Sun..Sat)
+--%A Locale's full weekday name, variable length (Sunday..Saturday)
+--%b Locale abbreviated month name (Jan..Dec)
+--%B Locale full month name, variable length (January..December)
+--%c locale date and time (Sat Nov 4 12:02:33 EST
+--%d Day of month (01..31)
+--%D Date (mm/dd/yy)
+--%H hour, using a 24-hour clock (23) [00-23] hours
+--Same as %h %b
+--%I hour, using a 12-hour clock (11) [01-12] Set with time ampm %p
+--%j Day of year (001..366)
+--%k hour (0..23)
+--%l hour (1..12)
+--%M minute (48) [00-59] minutes
+--%m month (09) [01-12] month
+--%n newline
+--%p AM or PM locale
+--%r time, 12 hours (hh:mm:ss [AP]M)
+--%S second (10) [00-61] seconds
+--%s number of seconds since 1970-01-01 0:00:00 UTC (nonstandard extension)
+--%T time, 24 hours (hh:mm:ss)
+--%t horizontal tab
+--%U Week of the year with Sunday as the first day of the week (00..53)
+--%V week number
+
+--%w weekday (3) [0-6 = Sunday-Saturday] Weekday number
+--%w day of week (0..6) (0 is Sunday)
+--%W Week of year (00..53) with Monday as the first day of the week
+--%x date (e.g., 09/16/98) date
+--%X time (e.g., 23:48:10) Hour Minute Second
+--%X Locale time representation (%H:%M:%S)
+--%x locale date representation (mm/dd/yy)
+--%Y full year (1998) year
+--%y two-digit year (98) [00-99] Two digit year
+--%y last two digits of year (00..99)
+--%Y year (1970...)
+--%Z time zone (eg EDT), or none if time zone cannot be determined
+--Summer time of %z timezone,osdate
+
+// List of remaining formats,added DMSserial compare original ver
+%d %hh:%mm:%ss (%hs hour, %ds day) => day hour:minute:second (hour serial, day series)
+%HH Infinite time, round down
+%MM Infinity, round down
+%SS infinite seconds, rounded down
+%hh Time within 24 hours, rounded down to the nearest whole number
+%mm Rounded down to the nearest 60 minutes
+%ss Seconds within 60 seconds, rounded down to the nearest whole number
+%ds infinite time, decimal 3 digits
+%hs infinity, decimal 3 digits
+%ms infinite seconds, decimal 3 digits
+%H tostring(hours_infinite)) infinite 1-digit version
+%M tostring(minutes_infinite))
+%S tostring(seconds_infinite))
+%d to string(days)) Number of days, rounded down to 1 digit
+%h tostring(hours)) 24 hours to the rest 1 digit version
+%m tostring(minutes))
+%s tostring(seconds))
+%t to string(tenths)) miri seconds
+
+
+------------------------------------------------------------------------------------
+added IMS@S birthday database version(game&idolbirthday).YES im im@s fun(^^)
+https://github.com/sokudon/deresute/blob/master/date-and-time_imasbirth.lua
+
+WEB-JSver(i think WEBverhtml-obsweb-source is greatful but takes a long time to complete than luascript version.)
+mirisita event  http://sokudon.s17.xrea.com/ibetimer.html
+deresute event  http://sokudon.s17.xrea.com/cgss_ibetimer.html
+imasgame  https://script.google.com/macros/s/AKfycbxnHzSLqLXRRX4FbsbcZaPW1_l5gXKrAqfyzoSjyWhJKAm_XNs/exec
+deresute  https://script.google.com/macros/s/AKfycbxppgaC0MqqXLeIiDdv9T_K_6KtnLqYr5BGnyEK_Q/exec
+mirisita  https://script.google.com/macros/s/AKfycbyvyGftWiIHOyIGpn9cW01uHQHiHe3t7WYCCax4LuL4PYw4L5M/exec
+
+--All out
+--%UTC%n%c%DST%n%x%X%z%n%s%n%ISO%n%ISOZ%n%VR%m month %d day (%Vw)%H hour %M minute %S seconds
+<img src="https://github.com/sokudon/deresute/blob/master/date-and-time_imasbirth.lua%20birthday.png">
+
+--Multiple time zones
+--%JST%nUTC+?? %UTC%nUTC Coordinated time %ISOZ%nISO8601 %ISO%n
+
+--Provide information on imass
+--%JST%n%i%n%J%is%n%K%it%n%E%ie%n
+
+--birthday
+--%JST%n%in%n%ib%n%ic
+
+--Independent expansion 2020/04/17
+--%EM I have a birthday
+
+--%E debug character 1 service end date
+--%J Debug character 2 Service start date
+--%K debug character 3 year anniversary
+--$i name of the game, freeze prevention
+--%is elapsed time from the anniversary time
+--Time until the anniversary of Aimas
+--%ie Elapsed time from the service end time of Aimas (no display if there is no data)
+--%ib Idol name birthday
+--%ic Time until idol name birthday
+--%in Idol name
+--%UTC worldtime set UTC setting, display UI setting time from UTC standard time, daylight saving time not supported
+--%JST ISO 8601 display Japan time
+--%ISO ISO8601 display local time
+--%ISOZ ISO8601 display UTC time
+--%Z Without summer time zone time difference information, Originally it is a time zone string but it cannot be used because it is garbled ()
+--%ZZ timezone,HH:mm timezone No summer time zone time difference information
+--%zz Daylight saving time + Time difference information HH:mm
+--%DST Output whether it is daylight saving time. With the argument "J", daylight saving time
+--%s unixtime,but freeze prevention
+--%VR--%Vr--%VH--%Vh--%VS--%Vs--%VT--%Vt Japan's Japanese calendar, starting year only
+
+THANKS
+ORIGINAL-SRC(GPL)
+https://obsproject.com/forum/resources/date-and-time.644/
+PARSE-JSON
+https://gist.github.com/zwh8800/9b0442efadc97408ffff248bc8573064
+get timezone diff(correctly daylight/summer time)
+http://lua-users.org/wiki/TimeZone
