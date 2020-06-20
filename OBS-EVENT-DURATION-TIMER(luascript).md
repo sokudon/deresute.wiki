@@ -139,8 +139,9 @@ mirisita  https://script.google.com/macros/s/AKfycbyvyGftWiIHOyIGpn9cW01uHQHiHe3
 --%VR--%Vr--%VH--%Vh--%VS--%Vs--%VT--%Vt Japan's Japanese calendar, starting year only
 </pre>
 THANKS
-ORIGINAL-SRC(GPL)
+ORIGINAL-SRC
 https://obsproject.com/forum/resources/date-and-time.644/
+https://obsproject.com/forum/resources/advanced-timer.637/
 PARSE-JSON
 https://gist.github.com/zwh8800/9b0442efadc97408ffff248bc8573064
 get timezone diff(correctly daylight/summer time)
