@@ -1,14 +1,17 @@
 this is obs timer plugin for event duration to display EVENT imfomations.
 
 https://github.com/sokudon/deresute/blob/master/OBSdere.lua
+<pre>
 //usage all out sample
 OS time: %N %n elapsed time %K %t Japan time: %JST %n Remaining time: %L %t%t Start time: %SJ%n Event time: %I %t%t End time %EJ% T%P%%n%Q
+</pre>
 <img src="https://github.com/sokudon/deresute/blob/master/OBSdere.lua%20duration.png">
 support time decription ISO8601/unix/local(depends on your OS clock settting).
 recommanded ISO861/unix format becasuse local time is defferent...
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_iso8601.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_unix.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_loca%20time.png">
+<pre>
 %T Event name/Title
 %N Current time OS dependent, time format possible
 %JST Japan time, time format available
@@ -83,7 +86,7 @@ Supports %K elapsed time and remaining format
 %m tostring(minutes))
 %s tostring(seconds))
 %t to string(tenths)) miri seconds
-
+</pre>
 
 ------------------------------------------------------------------------------------
 added IMS@S birthday database version(game&idolbirthday).YES im im@s fun(^^)
@@ -96,10 +99,12 @@ imasgame  https://script.google.com/macros/s/AKfycbxnHzSLqLXRRX4FbsbcZaPW1_l5gXK
 deresute  https://script.google.com/macros/s/AKfycbxppgaC0MqqXLeIiDdv9T_K_6KtnLqYr5BGnyEK_Q/exec
 mirisita  https://script.google.com/macros/s/AKfycbyvyGftWiIHOyIGpn9cW01uHQHiHe3t7WYCCax4LuL4PYw4L5M/exec
 
---All out
+<pre>
+--All out sample
 --%UTC%n%c%DST%n%x%X%z%n%s%n%ISO%n%ISOZ%n%VR%m month %d day (%Vw)%H hour %M minute %S seconds
+</pre>
 <img src="https://github.com/sokudon/deresute/blob/master/date-and-time_imasbirth.lua%20birthday.png">
-
+<pre>
 --Multiple time zones
 --%JST%nUTC+?? %UTC%nUTC Coordinated time %ISOZ%nISO8601 %ISO%n
 
@@ -132,7 +137,7 @@ mirisita  https://script.google.com/macros/s/AKfycbyvyGftWiIHOyIGpn9cW01uHQHiHe3
 --%DST Output whether it is daylight saving time. With the argument "J", daylight saving time
 --%s unixtime,but freeze prevention
 --%VR--%Vr--%VH--%Vh--%VS--%Vs--%VT--%Vt Japan's Japanese calendar, starting year only
-
+</pre>
 THANKS
 ORIGINAL-SRC(GPL)
 https://obsproject.com/forum/resources/date-and-time.644/
