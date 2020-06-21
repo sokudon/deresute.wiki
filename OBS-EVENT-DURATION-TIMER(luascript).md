@@ -16,8 +16,9 @@ CAUTION!! local time depends on urOS setting,if u donot use !!recommanded ISO860
 <img src="https://github.com/sokudon/deresute/blob/master/obs_multi-clock.png">
 <pre>
 %T Event name/Title
-%N Current time OS dependent, time format possible
+%N Current time !!!!!OS dependent!!!!!, time format possible
 %JST Japan time, time format available
+%UTC UTC ffset time OBS setting, time format available
 %I event period, remaining format support
 %T title name
 Supports %K elapsed time and remaining format
@@ -25,9 +26,11 @@ Supports %K elapsed time and remaining format
 %P progress%
 %Q progress bar
 %SJ event start Japan time
-%S event start time
+%SU event start UTC ffset time OBS setting
+%S event start time !!!!!OS dependent!!!!!
 %EJ event end Japan time
-%E event end time
+%EU event end UTC ffset time OBS setting
+%E event end time !!!!!OS dependent!!!!!
 
 // Time format list
 %Y-%m-%dT%H:%M:%S%z (%a) => 2020-06-02T01:52:00+0900 (Tue day)
