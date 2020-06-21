@@ -6,16 +6,16 @@ https://github.com/sokudon/deresute/blob/master/OBSdere.lua
 OS time: %N %n elapsed time %K %t Japan time: %JST %n Remaining time: %L %t%t Start time: %SJ%n Event time: %I %t%t End time %EJ% T%P%%n%Q
 </pre>
 <img src="https://github.com/sokudon/deresute/blob/master/OBSdere.lua%20duration.png">
-support time description ISO8601/unix/local(depends on your OS clock settting).
+support START/END time description format ISO8601/unix/local(depends on your OS clock settting).
 recommanded ISO8601/unix format becasuse local time is defferent...
+CAUTION!! local time depends on urOS setting,if u donot use !!recommanded ISO8601/unix!!,maybe incorrect timer..
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_iso8601.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_unix.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_loca%20time.png">
-add "U"chara datetime force UTC offset to avoid inncorrect time setting."U" value OBS-UI worldtime UTC setting
-force UTC offset YYYY/MM/DD HH:mmU   try to change ISO8601 format=> YYYY/MM/DDTHH:mm:00+(UTC- OFFSET)
+localtime+"U"chara datetime force UTC offset to avoid inncorrect time setting."U" value OBS-UI worldtime UTC setting
+force UTC offset applyed, YYYY/MM/DD HH:mmU   try to change ISO8601 format=> YYYY/MM/DDTHH:mm:00+(UTC- OFFSET)
 <img src="https://github.com/sokudon/deresute/blob/master/obs_force_utc.png">
 OBS multi clock  sample::OS(this UTC0),OBS UTC setting +10.00,JPtime +0900<br>
-CAUTION!! local time depends on urOS setting,if u donot use !!recommanded ISO8601/unix!!,maybe incorrect timer..
 <img src="https://github.com/sokudon/deresute/blob/master/obs_multi-clock.png">
 <pre>
 %T Event name/Title
