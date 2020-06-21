@@ -11,6 +11,9 @@ recommanded ISO8601/unix format becasuse local time is defferent...
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_iso8601.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_unix.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_loca%20time.png">
+add "U"chara datetime force UTC offset to avoid inncorrect time setting."U" value OBS-UI worldtime UTC setting
+force UTC offset YYYY/MM/DD HH:mmU   try to change ISO8601 format=> YYYY/MM/DDTHH:mm:00+(UTC- OFFSET)
+<img src="https://github.com/sokudon/deresute/blob/master/obs_force_utc.png">
 OBS multi clock  sample::OS(this UTC0),OBS UTC setting +10.00,JPtime +0900<br>
 CAUTION!! local time depends on urOS setting,if u donot use !!recommanded ISO8601/unix!!,maybe incorrect timer..
 <img src="https://github.com/sokudon/deresute/blob/master/obs_multi-clock.png">
@@ -26,10 +29,10 @@ Supports %K elapsed time and remaining format
 %P progress%
 %Q progress bar
 %SJ event start Japan time
-%SU event start UTC ffset time OBS setting
+%SU event start UTC offset time OBS setting
 %S event start time !!!!!OS dependent!!!!!
 %EJ event end Japan time
-%EU event end UTC ffset time OBS setting
+%EU event end UTC offset time OBS setting
 %E event end time !!!!!OS dependent!!!!!
 
 // Time format list
