@@ -13,8 +13,8 @@ CAUTION!! local time depends on urOS setting,if u donot use !!recommanded ISO860
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_unix.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs_duration_loca%20time.png">
 localtime+"U"chara datetime force UTC offset to avoid inncorrect time setting."U" value OBS-UI worldtime UTC setting
-force UTC offset applyed, YYYY/MM/DD HH:mmU   try to change ISO8601 format=> YYYY/MM/DDTHH:mm:00+(UTC- OFFSET)
-standart some TIMEstring support.eX: 2020/06/22  01:44JST  parsered as JST(^^)
+force UTC offset applyed, YYYY/MM/DD HH:mmU   try to change ISO8601 format=> YYYY/MM/DDTHH:mm:00+(UTC- OFFSET)<br>
+<a href="#JST">standart some TIMEstring support.eX: 2020/06/22  01:44JST  parsered as JST(^^)
 <pre>
 NZDT	+1300
 FJST	+1300
