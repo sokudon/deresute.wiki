@@ -97,7 +97,7 @@ ISO8601     ;  2020-06-27T21:00:00+09:00<br>
 chinese millionlive endtime setting for oversea games.<br>
 LOCAL+TIMEST;  2020/06/27 21:00HKT<br>
 ISO8601     ;  2020-06-27T21:00:00+08:00<br>
-<img src="https://github.com/sokudon/deresute/blob/master/mirion_ch.png">
+<img src="https://github.com/sokudon/deresute/blob/master/mirion_cn.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs_timer2.png">
 
 OBS multi clock  sample::OS(this UTC0),OBS UTC setting +10.00,JPtime +0900<br>
