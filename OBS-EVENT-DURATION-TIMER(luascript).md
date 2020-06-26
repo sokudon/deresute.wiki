@@ -90,6 +90,16 @@ ART	-0300
 </pre>
 <img src="https://github.com/sokudon/deresute/blob/master/obs_force_utc.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs.timestring.png">
+korean millionlive endtime setting for oversea games.
+LOCAL+TIMEST;  2020/06/27 21:00KST
+ISO8601     ;  2020-06-27T21:00:00+09:00
+<img src="https://github.com/sokudon/deresute/blob/master/obs_timer1.png">
+chinese millionlive endtime setting for oversea games.
+LOCAL+TIMEST;  2020/06/27 21:00HKT
+ISO8601     ;  2020-06-27T21:00:00+08:00
+<img src="https://github.com/sokudon/deresute/blob/master/mirion_ch.png">
+<img src="https://github.com/sokudon/deresute/blob/master/obs_timer2.png">
+
 OBS multi clock  sample::OS(this UTC0),OBS UTC setting +10.00,JPtime +0900<br>
 <img src="https://github.com/sokudon/deresute/blob/master/obs_multi-clock.png">
 <pre>
