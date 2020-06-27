@@ -189,7 +189,7 @@ https://github.com/sokudon/deresute/blob/master/date-and-time_imasbirth.lua
 WEB-JSver(i think WEBverhtml-obsweb-source is greatful but takes a long time to complete than luascript version.)<br>
 mirisita event  http://sokudon.s17.xrea.com/ibetimer.html<br>
 deresute event  http://sokudon.s17.xrea.com/cgss_ibetimer.html<br>
-imasgame  https://script.google.com/macros/s/AKfycbxnHzSLqLXRRX4FbsbcZaPW1_l5gXKrAqfyzoSjyWhJKAm_XNs/exec<br>
+imasgame(added KOREAN/CHINA miri)  https://script.google.com/macros/s/AKfycbxnHzSLqLXRRX4FbsbcZaPW1_l5gXKrAqfyzoSjyWhJKAm_XNs/exec<br>
 deresute  https://script.google.com/macros/s/AKfycbxppgaC0MqqXLeIiDdv9T_K_6KtnLqYr5BGnyEK_Q/exec<br>
 mirisita  https://script.google.com/macros/s/AKfycbyvyGftWiIHOyIGpn9cW01uHQHiHe3t7WYCCax4LuL4PYw4L5M/exec<br><br>
 
