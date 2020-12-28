@@ -16,77 +16,77 @@ localtime+"U"chara datetime force UTC offset to avoid inncorrect time setting."U
 force UTC offset applyed, YYYY/MM/DD HH:mmU   try to change ISO8601 format=> YYYY/MM/DDTHH:mm:00+(UTC- OFFSET)<br>
 <a href="#JST"></a>standart some TIMEstring support.eX: 2020/06/22  01:44JST  parsered as JST(^^)
 <pre>
-NZDT	+1300
-FJST	+1300
-NZST	+1200
-FJT	+1200
-AEDT	+1100
-ACDT	+1030
-ChST	+1000
-AEST	+1000
-ACST	+0930
-WIT	+0900
-PWT	+0900
-KST	+0900
-JST	+0900
-AWDT	+0900
-WITA	+0800
-PHT	+0800
-MYT	+0800
-HKT	+0800
-CST	+0800
-BNT	+0800
-AWST	+0800
-WIB	+0700
-ICT	+0700
-MMT	+0630
-CCT	+0630
-BTT	+0600
-BDT	+0600
-NPT	+0545
-IST	+0530
-PKT	+0500
-IRDT	+0430
-AFT	+0430
-GST	+0400
-IRST	+0330
-IDT	+0300
-EEST	+0300
-EAT	+0300
-IST	+0200
-EET	+0200
-CEST	+0200
-CAT	+0200
-WEST	+0100
-WAT	+0100
-CET	+0100
-BST	+0100
-WET	+0000
-UTC	+0000
-GMT	+0000
-SST	-1100
-HST	-1000
-AKST	-0900
-PST	-0800
-AKDT	-0800
-PDT	-0700
-MST	-0700
-MDT	-0600
-CST	-0600
-PET	-0500
-EST	-0500
-ECT	-0500
-CST	-0500
-COT	-0500
-CDT	-0500
-EDT	-0400
-CLT	-0400
-CDT	-0400
-BOT	-0400
-UYT	-0300
-CLST	-0300
-BRT	-0300
-ART	-0300
+{"ACDT,"+1030"}, 
+{"ACST,"+0930"}, 
+{"AEDT,"+1100"}, 
+{"AEST,"+1000"}, 
+{"AFT,"+0430"}, 
+{"AKDT,"-0800"}, 
+{"AKST,"-0900"}, 
+{"ART,"-0300"}, 
+{"AWDT,"+0900"}, 
+{"AWST,"+0800"}, 
+{"BDT,"+0600"}, 
+{"BNT,"+0800"}, 
+{"BOT,"-0400"}, 
+{"BRT,"-0300"}, 
+{"BST,"+0100"}, 
+{"BTT,"+0600"}, 
+{"CAT,"+0200"}, 
+{"CCT,"+0630"}, 
+{"cDT,"-0400"}, 
+{"CDT,"-0500"},  --CDT 米国中部標準時(夏時間)"}, 
+{"CEST,"+0200"}, 
+{"CET,"+0100"}, 
+{"CLST,"-0300"}, 
+{"CLT,"-0400"}, 
+{"COT,"-0500"}, 
+{"cst,"+0800"},  --CST 中国標準時の時差"}, 
+{"cST,"-0500"}, 
+{"CST,"-0600"},  --CST 米国中部標準時の時差"}, 
+{"ChST,"+1000"}, 
+{"EAT,"+0300"}, 
+{"ECT,"-0500"}, 
+{"EDT,"-0400"}, 
+{"EEST,"+0300"}, 
+{"EET,"+0200"}, 
+{"EST,"-0500"}, 
+{"FJST,"+1300"}, 
+{"FJT,"+1200"}, 
+{"GMT,"+0000"}, 
+{"GST,"+0400"}, 
+{"HKT,"+0800"}, 
+{"HST,"-1000"}, 
+{"ICT,"+0700"}, 
+{"IDT,"+0300"}, 
+{"iST,"+0200"},  --イスラエル標準時 UTC,"+0200"}, 
+{"IST,"+0530"},  --インド標準時 UTC,"+0530"}, 
+{"IRDT,"+0430"}, 
+{"IRST,"+0330"}, 
+{"JST,"+0900"}, 
+{"KST,"+0900"}, 
+{"MDT,"-0600"}, 
+{"MMT,"+0630"}, 
+{"MST,"-0700"}, 
+{"MYT,"+0800"}, 
+{"NPT,"+0545"}, 
+{"NZDT,"+1300"}, 
+{"NZST,"+1200"}, 
+{"PDT,"-0700"}, 
+{"PET,"-0500"}, 
+{"PHT,"+0800"}, 
+{"PKT,"+0500"}, 
+{"PST,"-0800"}, 
+{"PWT,"+0900"}, 
+{"SST,"-1100"}, 
+{"UTC,"+0000"}, 
+{"UYT,"-0300"}, 
+{"WAT,"+0100"}, 
+{"WEST,"+0100"}, 
+{"WET,"+0000"}, 
+{"WIB,"+0700"}, 
+{"WIT,"+0900"}, 
+{"WITA,"+0800"}
 </pre>
 <img src="https://github.com/sokudon/deresute/blob/master/obs_force_utc.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs.timestring.png">
