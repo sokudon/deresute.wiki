@@ -42,7 +42,7 @@ CLST -0300
 CLT -0400 
 COT -0500 
 cst +0800 china ST
-cST -0500 USA central ST
+cST -0500 cuba ST
 CST -0600 USA central St
 ChST +1000 
 EAT +0300 
@@ -185,15 +185,16 @@ Supports %K elapsed time and remaining format
 ------------------------------------------------------------------------------------
 added IMS@S birthday database version(game&idolbirthday).YES im im@s fun(^^)
 https://github.com/sokudon/deresute/blob/master/date-and-time_imasbirth.lua
+hatsunemiku games
+https://github.com/sokudon/miku/blob/master/date-and-time_miku.lua
+arcade rythmgames
+https://github.com/sokudon/acotoge/blob/master/date-and-time_kacbirth%20all.lua
 
 WEB-JSver(i think WEBverhtml-obsweb-source is greatful but takes a long time to complete than luascript version.)<br>
-imasgame  https://script.google.com/macros/s/AKfycbxnHzSLqLXRRX4FbsbcZaPW1_l5gXKrAqfyzoSjyWhJKAm_XNs/exec<br>
-deresute  https://script.google.com/macros/s/AKfycbxppgaC0MqqXLeIiDdv9T_K_6KtnLqYr5BGnyEK_Q/exec<br>
-mirisita  https://script.google.com/macros/s/AKfycbyvyGftWiIHOyIGpn9cW01uHQHiHe3t7WYCCax4LuL4PYw4L5M/exec<br>
 //game event timers<br>
 mirisita event  http://sokudon.s17.xrea.com/ibetimer.html<br>
 deresute event  http://sokudon.s17.xrea.com/cgss_ibetimer.html<br>
-mirisita(JP,KR,CN)/deresute https://script.google.com/macros/s/AKfycbwe4_OCeT_uZtug_R4XWnGFORRPr6Dwzbal2n-B8z90Fgk5bTR7/exec<br>
+
 
 <pre>
 --All out sample
