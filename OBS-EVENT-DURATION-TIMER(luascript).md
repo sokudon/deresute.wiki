@@ -34,7 +34,7 @@ BST +0100
 BTT +0600 
 CAT +0200 
 CCT +0630 
-cDT -0400 USA central daysaving
+cDT -0400 cuba daysaving
 CDT -0500 USA central daysaving
 CEST +0200 
 CET +0100 
