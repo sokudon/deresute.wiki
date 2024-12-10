@@ -3,7 +3,11 @@ this is obs timer plugin for event duration to display EVENT imfomations.
 https://github.com/sokudon/deresute/blob/master/OBSdere.lua
 <pre>
 //usage all out sample
-OS time: %N %n elapsed time %K %t Japan time: %JST %n Remaining time: %L %t%t Start time: %SJ%n Event time: %I %t%t End time %EJ% T%P%%n%Q
+OS time: %N 
+elapsed time %K %t Japan time: %JST 
+Remaining time: %L %t%t Start time: %SJ
+Event time: %I %t%t End time %EJ% T%P%
+%Q
 </pre>
 <img src="https://github.com/sokudon/deresute/blob/master/OBSdere.lua%20duration.png">
 support START/END time description format ISO8601/unix/local(depends on your OS clock settting).
@@ -158,8 +162,8 @@ Supports %K elapsed time and remaining format
 --%y two-digit year (98) [00-99] Two digit year
 --%y last two digits of year (00..99)
 --%Y year (1970...)
---%Z time zone (eg EDT), or none if time zone cannot be determined
---Summer time of %z timezone,osdate
+<s>--%Z time zone (eg EDT), or none if time zone cannot be determined</s> windows11+lastes OBS freeze &string(),this script deleted...
+-%z timezone,osdate  DST Summer time 
 
 // List of remaining formats,added DMSserial compare original ver
 %d %hh:%mm:%ss (%hs hour, %ds day) => day hour:minute:second (hour serial, day series)
@@ -197,11 +201,6 @@ deresute event  http://sokudon.s17.xrea.com/cgss_ibetimer.html<br>
 
 
 <pre>
---All out sample
---%UTC%n%c%DST%n%x%X%z%n%s%n%ISO%n%ISOZ%n%VR%m month %d day (%Vw)%H hour %M minute %S seconds
-</pre>
-<img src="https://github.com/sokudon/deresute/blob/master/date-and-time_imasbirth.lua%20birthday.png">
-<pre>
 --Multiple time zones
 --%JST%nUTC+?? %UTC%nUTC Coordinated time %ISOZ%nISO8601 %ISO%n
 
@@ -228,12 +227,7 @@ deresute event  http://sokudon.s17.xrea.com/cgss_ibetimer.html<br>
 --%JST ISO 8601 display Japan time
 --%ISO ISO8601 display local time
 --%ISOZ ISO8601 display UTC time
---%Z Without summer time zone time difference information, Originally it is a time zone string but it cannot be used because it is garbled ()
---%ZZ timezone,HH:mm timezone No summer time zone time difference information
---%zz Daylight saving time + Time difference information HH:mm
---%DST Output whether it is daylight saving time. With the argument "J", daylight saving time
---%s unixtime,but freeze prevention
---%VR--%Vr--%VH--%Vh--%VS--%Vs--%VT--%Vt Japan's Japanese calendar, starting year only
+
 </pre>
 THANKS
 ORIGINAL-SRC
