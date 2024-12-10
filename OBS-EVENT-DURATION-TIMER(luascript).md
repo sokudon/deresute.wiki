@@ -101,6 +101,17 @@ ISO8601     ;  2020-06-27T21:00:00+09:00<br>
 chinese millionlive endtime setting for oversea games.<br>
 LOCAL+TIMEST;  2020/06/27 21:00HKT<br>
 ISO8601     ;  2020-06-27T21:00:00+08:00<br>
+
+2024/12/10　support RFC2822　strings(),see test paser<br>
+"Tue, 15 Nov 1994 08:12:31 +0200",  -- With seconds<br>
+        --"16 Nov 1994 08:12 GMT",            -- Without seconds<br>
+        --"17 Nov 94 08:12:31 EST",           -- With seconds, 2-digit year<br>
+        --"18 Nov 94 08:12 EDT",              -- Without seconds, 2-digit year<br>
+        --"19 Nov 94 08 EDT",              -- Without seconds, 2-digit year<br>
+        --"11 Nov 94 EDT",              -- Without seconds, 2-digit year<br>
+        "28 Nov 2024 22:00:00 JST",<br>
+        "28 Nov 2024 22:00 JST",<br>
+        "28 Nov 2024 22 +0900"<br>
 <img src="https://github.com/sokudon/deresute/blob/master/mirion_cn.png">
 <img src="https://github.com/sokudon/deresute/blob/master/obs_timer2.png">
 
